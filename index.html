@@ -1,0 +1,64 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DateSim</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="loading-screen">
+            <div class="loader"></div>
+            <p>Loading your dating experience...</p>
+        </div>
+        
+        <div id="main-screen" class="hidden">
+            <h1>DateSim</h1>
+            <p>Choose a character to date:</p>
+            <div id="character-selection"></div>
+        </div>
+        
+        <div id="date-screen" class="hidden">
+            <div id="location-display">
+                <img id="location-image" alt="Date Location">
+                <div id="location-name"></div>
+            </div>
+            
+            <div id="character-display">
+                <img id="character-image" alt="Character">
+                <div id="character-name"></div>
+            </div>
+            
+            <div id="dialogue-box">
+                <p id="dialogue-text"></p>
+            </div>
+            
+            <div id="options-container">
+                <div id="dialogue-options"></div>
+                <div id="location-options" class="hidden">
+                    <p>Choose a location:</p>
+                    <div id="location-buttons"></div>
+                    <button id="back-to-dialogue">Return to conversation</button>
+                </div>
+            </div>
+            
+            <div id="controls">
+                <button id="change-location">Change Location</button>
+                <button id="end-date">End Date</button>
+            </div>
+        </div>
+    </div>
+    
+    <script type="importmap">
+    {
+        "imports": {
+            "marked": "https://cdn.jsdelivr.net/npm/marked@4.0.0/lib/marked.esm.js"
+        }
+    }
+    </script>
+    <script src="characters.js"></script>
+    <script src="locations.js"></script>
+    <script src="app.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
